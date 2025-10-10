@@ -41,7 +41,10 @@ Gem::Specification.new do |spec|
   spec.bindir = "exe"
   spec.executables = spec.files.grep(%r{\Aexe/}) { |f| File.basename(f) }
   spec.require_paths = ["lib"]
-  spec.extensions = ["ext/rust_accelerated_gem/Cargo.toml"]
+  spec.extensions = ["ext/rust_accelerated_gem/extconf.rb"]
+
+  # Post-install message and build hook
+  spec.post_install_message = "Building Rust extension for rust_accelerated_gem..."
 
   # Runtime dependencies
   spec.add_dependency "rb_sys", "~> 0.9"

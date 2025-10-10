@@ -1,0 +1,92 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# Script to build all local path gems defined in Gemfile
+
+require 'fileutils'
+
+def build_local_gems
+  # Find project root (where Gemfile is located)
+  # If script is in script/ directory, go up one level
+  script_dir = File.dirname(__FILE__)
+  project_root = File.expand_path('..', script_dir)
+  gemfile_path = File.join(project_root, 'Gemfile')
+  
+  unless File.exist?(gemfile_path)
+    puts "Gemfile not found at #{gemfile_path}"
+    exit 1
+  end
+  
+  gemfile_content = File.read(gemfile_path)
+  
+  path_gems = []
+  gemfile_content.scan(/gem\s+["']([^"']+)["'].*path:\s*["']([^"']+)["']/) do |name, path|
+    # Resolve path relative to project root
+    full_path = File.expand_path(path, project_root)
+    path_gems << { name: name, path: full_path }
+  end
+  
+  if path_gems.empty?
+    puts "No path gems found in Gemfile"
+    return true
+  end
+  
+  puts "Found #{path_gems.length} local path gem(s):"
+  path_gems.each { |gem| puts "  - #{gem[:name]} (#{File.basename(gem[:path])})" }
+  puts
+  
+  success = true
+  
+  path_gems.each do |gem_info|
+    puts "Building #{gem_info[:name]}..."
+    
+    unless Dir.exist?(gem_info[:path])
+      puts "  Error: Directory #{gem_info[:path]} does not exist"
+      success = false
+      next
+    end
+    
+    Dir.chdir(gem_info[:path]) do
+      unless File.exist?('Rakefile')
+        puts "  Warning: No Rakefile found in #{gem_info[:path]}"
+        next
+      end
+      
+      # Clean previous builds
+      system("rake clean 2>/dev/null")
+      
+      # Build the gem
+      puts "  Running 'rake build'..."
+      result = system("rake build")
+      
+      if result
+        puts "  ✓ Successfully built #{gem_info[:name]}"
+        
+        # Check if gem was created
+        pkg_dir = File.join(gem_info[:path], 'pkg')
+        if Dir.exist?(pkg_dir)
+          gem_files = Dir.glob(File.join(pkg_dir, "*.gem"))
+          if gem_files.any?
+            puts "  ✓ Gem file(s) created: #{gem_files.map { |f| File.basename(f) }.join(', ')}"
+          end
+        end
+      else
+        puts "  ✗ Failed to build #{gem_info[:name]}"
+        success = false
+      end
+    end
+    puts
+  end
+  
+  if success
+    puts "All local gems built successfully!"
+  else
+    puts "Some gems failed to build. Check the output above for details."
+  end
+  
+  success
+end
+
+if __FILE__ == $0
+  exit(build_local_gems ? 0 : 1)
+end

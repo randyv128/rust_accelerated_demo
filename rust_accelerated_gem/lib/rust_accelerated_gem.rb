@@ -7,6 +7,7 @@ begin
   require_relative "rust_accelerated_gem/rust_accelerated_gem"
 rescue LoadError => e
   warn "Failed to load Rust extension: #{e.message}"
+  warn "Run 'ruby script/build-local-gems' from the main project to build the extension"
   warn "Falling back to pure Ruby implementation"
   
   # Pure Ruby fallback implementation
