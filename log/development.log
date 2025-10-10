@@ -1,0 +1,1415 @@
+Started GET "/up" for ::1 at 2025-10-10 15:03:38 -0700
+  [1m[35m (0.2ms)[0m  [1m[35mCREATE TABLE "schema_migrations" ("version" varchar NOT NULL PRIMARY KEY) /*application='RustAcceleratedDemo'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE TABLE "ar_internal_metadata" ("key" varchar NOT NULL PRIMARY KEY, "value" varchar, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL) /*application='RustAcceleratedDemo'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='RustAcceleratedDemo'*/[0m
+Processing by Rails::HealthController#show as */*
+  Rendering html template
+  Rendered html template (Duration: 0.0ms | GC: 0.0ms)
+Completed 200 OK in 20ms (Views: 2.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started HEAD "/up" for ::1 at 2025-10-10 15:03:43 -0700
+Processing by Rails::HealthController#show as */*
+  Rendering html template
+  Rendered html template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 16ms (Views: 0.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:03:48 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 242ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 42.3ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:03:53 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/benchmark" for ::1 at 2025-10-10 15:03:58 -0700
+Processing by SearchController#benchmark as */*
+Completed 200 OK in 1380ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 205.4ms)
+
+
+Started GET "/up" for ::1 at 2025-10-10 15:04:04 -0700
+Processing by Rails::HealthController#show as */*
+  Rendering html template
+  Rendered html template (Duration: 0.0ms | GC: 0.0ms)
+Completed 200 OK in 15ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:04:04 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 233ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 42.8ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:04:05 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 76ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:04:05 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 228ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 41.4ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:04:05 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 75ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:04:05 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 228ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 41.0ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:04:05 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 228ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 40.9ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:04:05 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 228ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 41.7ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:04:06 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 227ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 41.3ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:04:06 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 228ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 41.1ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:04:06 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 228ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 41.3ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:04:06 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 228ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 39.8ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:04:07 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 231ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 42.1ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:04:07 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 229ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 41.8ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:04:07 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 228ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 41.4ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:04:07 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 76ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:04:08 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.1ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:04:08 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 76ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:04:08 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 76ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:04:08 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 78ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.8ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:04:08 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.5ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:04:08 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 75ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:04:08 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 76ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.1ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:04:08 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 75ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:04:08 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/benchmark" for ::1 at 2025-10-10 15:04:08 -0700
+Processing by SearchController#benchmark as */*
+Completed 200 OK in 1383ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 208.7ms)
+
+
+Started GET "/" for ::1 at 2025-10-10 15:08:49 -0700
+Processing by Rails::WelcomeController#index as HTML
+  Rendering /Users/mrpandapants/.rbenv/versions/3.2.2/lib/ruby/gems/3.2.0/gems/railties-8.0.3/lib/rails/templates/rails/welcome/index.html.erb
+  Rendered /Users/mrpandapants/.rbenv/versions/3.2.2/lib/ruby/gems/3.2.0/gems/railties-8.0.3/lib/rails/templates/rails/welcome/index.html.erb (Duration: 0.3ms | GC: 0.0ms)
+Completed 200 OK in 26ms (Views: 0.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.1ms)
+
+
+Started GET "/search/benchmark" for ::1 at 2025-10-10 15:09:16 -0700
+Processing by SearchController#benchmark as HTML
+Completed 200 OK in 1371ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 207.4ms)
+
+
+Started GET "/favicon.ico" for ::1 at 2025-10-10 15:09:18 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:09:38 -0700
+Processing by SearchController#ruby_humanize as HTML
+Completed 200 OK in 239ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 48.3ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:09:43 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:09:48 -0700
+Processing by SearchController#ruby_humanize as HTML
+Completed 200 OK in 242ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 46.6ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:09:48 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:09:50 -0700
+Processing by SearchController#ruby_humanize as HTML
+Completed 200 OK in 241ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 50.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:09:50 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:09:57 -0700
+Processing by SearchController#ruby_humanize as HTML
+Completed 200 OK in 238ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 47.5ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:09:57 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:09:58 -0700
+Processing by SearchController#ruby_humanize as HTML
+Completed 200 OK in 243ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 50.5ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:09:59 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:10:03 -0700
+Processing by SearchController#ruby_humanize as HTML
+Completed 200 OK in 236ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 45.8ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:10:03 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:10:04 -0700
+Processing by SearchController#ruby_humanize as HTML
+Completed 200 OK in 241ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 49.6ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:10:04 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:10:05 -0700
+Processing by SearchController#ruby_humanize as HTML
+Completed 200 OK in 237ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 46.1ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:10:06 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:10:12 -0700
+Processing by SearchController#rust_humanize as HTML
+Completed 200 OK in 86ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:10:12 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:10:19 -0700
+Processing by SearchController#rust_humanize as HTML
+Completed 200 OK in 86ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:10:19 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:10:20 -0700
+Processing by SearchController#rust_humanize as HTML
+Completed 200 OK in 85ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:10:20 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:10:21 -0700
+Processing by SearchController#rust_humanize as HTML
+Completed 200 OK in 86ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:10:21 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:10:24 -0700
+Processing by SearchController#rust_humanize as HTML
+Completed 200 OK in 83ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:10:24 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:11:52 -0700
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='RustAcceleratedDemo'*/[0m
+Processing by SearchController#rust_humanize as HTML
+Completed 200 OK in 82ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.1ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:11:58 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:12:01 -0700
+Processing by SearchController#ruby_humanize as HTML
+Completed 200 OK in 237ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 40.2ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:12:01 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:12:02 -0700
+Processing by SearchController#ruby_humanize as HTML
+Completed 200 OK in 229ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 31.4ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:12:02 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:12:05 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:12:05 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:12:06 -0700
+Processing by SearchController#rust_humanize as HTML
+Completed 200 OK in 88ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:12:06 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:12:08 -0700
+Processing by SearchController#rust_humanize as HTML
+Completed 200 OK in 87ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:12:08 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:12:09 -0700
+Processing by SearchController#rust_humanize as HTML
+Completed 200 OK in 87ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:12:09 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:15:07 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:15:16 -0700
+Processing by SearchController#rust_humanize as HTML
+Completed 200 OK in 87ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:15:16 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:15:24 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:15:24 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:15:27 -0700
+Processing by SearchController#ruby_humanize as HTML
+Completed 200 OK in 222ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 30.5ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:15:27 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:21:36 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/search/ruby_json_serialize"):
+  
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:21:42 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/search/ruby_json_serialize"):
+  
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:21:47 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 256ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 52.3ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:22:06 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/search/ruby_json_serialize"):
+  
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:22:32 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/search/ruby_json_serialize"):
+  
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:22:38 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/search/ruby_json_serialize"):
+  
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:26:05 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/search/ruby_json_serialize"):
+  
+Started HEAD "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:26:11 -0700
+  
+ActionController::RoutingError (No route matches [HEAD] "/search/ruby_json_serialize"):
+  
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:26:43 -0700
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='RustAcceleratedDemo'*/[0m
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 325ms (Views: 88.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 89.5ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:26:49 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 447ms (Views: 75.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 24.6ms)
+
+
+Started GET "/up" for ::1 at 2025-10-10 15:26:55 -0700
+Processing by Rails::HealthController#show as */*
+  Rendering html template
+  Rendered html template (Duration: 0.0ms | GC: 0.0ms)
+Completed 200 OK in 16ms (Views: 1.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:26:55 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 239ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 47.1ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:26:55 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 81ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:26:55 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 287ms (Views: 83.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 65.0ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:26:55 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 405ms (Views: 74.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 5.6ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:26:56 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 257ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 66.4ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:26:56 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 78ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.5ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:26:56 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 294ms (Views: 87.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 71.9ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:26:56 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 425ms (Views: 78.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 30.1ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:26:57 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 232ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 42.2ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:26:57 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 234ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 45.1ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:26:57 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 243ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 49.6ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:26:58 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 233ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 44.5ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:26:58 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 235ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 47.1ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:26:58 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 234ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 45.0ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:26:58 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 239ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 47.2ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:26:59 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 234ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 45.2ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:26:59 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:26:59 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 78ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:26:59 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:26:59 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 78ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.2ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:26:59 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:26:59 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:00 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:00 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:00 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 291ms (Views: 77.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 67.3ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:00 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 278ms (Views: 79.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 49.3ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:00 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 276ms (Views: 79.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 54.9ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:01 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 276ms (Views: 96.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 54.7ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:01 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 318ms (Views: 92.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 86.2ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:02 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 292ms (Views: 82.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 66.5ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:02 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 289ms (Views: 80.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 65.6ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:02 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 293ms (Views: 84.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 66.9ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:03 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 429ms (Views: 91.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 24.3ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:03 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 422ms (Views: 75.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 29.2ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:04 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 409ms (Views: 86.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 9.1ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:04 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 408ms (Views: 84.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 12.6ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:05 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 426ms (Views: 74.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 25.9ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:05 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 417ms (Views: 93.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 17.7ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:06 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 407ms (Views: 85.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 11.0ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:06 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 419ms (Views: 93.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 20.3ms)
+
+
+Started GET "/up" for ::1 at 2025-10-10 15:27:12 -0700
+Processing by Rails::HealthController#show as */*
+  Rendering html template
+  Rendered html template (Duration: 0.0ms | GC: 0.0ms)
+Completed 200 OK in 16ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:12 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 233ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 44.3ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:12 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 78ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.0ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:12 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 288ms (Views: 78.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 66.6ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:13 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 431ms (Views: 77.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 33.8ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:13 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 224ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 35.2ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:13 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 79ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.4ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:13 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 283ms (Views: 82.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 61.5ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:14 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 402ms (Views: 74.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 7.0ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:14 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 232ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 42.2ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:14 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 260ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 71.1ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:15 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 254ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 63.1ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:15 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 255ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 65.2ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:15 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 247ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 59.1ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:16 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 250ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 61.3ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:16 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 248ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 58.7ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:16 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 249ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 60.6ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:16 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 78ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:16 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:17 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:17 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 78ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.1ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:17 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.5ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:17 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 79ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:17 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:17 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 78ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:17 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 288ms (Views: 78.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 66.6ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:18 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 290ms (Views: 100.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 65.4ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:18 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 309ms (Views: 93.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 73.5ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:18 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 300ms (Views: 82.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 73.7ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:19 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 298ms (Views: 81.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 73.8ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:19 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 299ms (Views: 83.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 73.6ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:19 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 299ms (Views: 82.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 74.8ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:20 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 299ms (Views: 83.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 73.5ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:20 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 425ms (Views: 100.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 25.5ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:21 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 422ms (Views: 99.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 18.3ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:21 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 413ms (Views: 88.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 12.4ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:22 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 428ms (Views: 77.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 29.9ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:22 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 408ms (Views: 80.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 10.9ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:23 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 408ms (Views: 86.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 9.6ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:23 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 405ms (Views: 78.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 8.1ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:24 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 409ms (Views: 75.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 12.6ms)
+
+
+Started GET "/up" for ::1 at 2025-10-10 15:27:30 -0700
+Processing by Rails::HealthController#show as */*
+  Rendering html template
+  Rendered html template (Duration: 0.0ms | GC: 0.0ms)
+Completed 200 OK in 16ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:30 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 255ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 63.9ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:30 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 79ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.8ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:30 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 290ms (Views: 77.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 67.6ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:30 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 403ms (Views: 74.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 5.1ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:31 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 228ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 37.8ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:31 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 81ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 2.6ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:31 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 274ms (Views: 78.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 52.4ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:32 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 415ms (Views: 74.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 12.4ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:32 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 229ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 39.7ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:32 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 231ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 41.6ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:33 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 231ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 40.7ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:33 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 257ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 67.6ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:33 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 255ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 62.2ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:33 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:33 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:33 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:34 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 78ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.6ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:34 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:34 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 301ms (Views: 88.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 72.5ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:34 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 298ms (Views: 91.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 68.9ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:35 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 295ms (Views: 80.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 71.4ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:35 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 299ms (Views: 82.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 73.9ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:35 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 295ms (Views: 80.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 72.1ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:36 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 428ms (Views: 102.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 26.9ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:36 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 416ms (Views: 92.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 12.1ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:37 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 401ms (Views: 73.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 8.0ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:37 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 419ms (Views: 86.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 16.3ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:38 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 403ms (Views: 82.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 8.2ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:53 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 276ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 83.7ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:53 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 261ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 68.4ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:54 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 252ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 62.5ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:54 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 254ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 64.1ms)
+
+
+Started GET "/search/ruby_humanize" for ::1 at 2025-10-10 15:27:54 -0700
+Processing by SearchController#ruby_humanize as */*
+Completed 200 OK in 254ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 63.7ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:55 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 78ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:55 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 77ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:55 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 78ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:55 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 79ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.2ms)
+
+
+Started GET "/search/rust_humanize" for ::1 at 2025-10-10 15:27:55 -0700
+Processing by SearchController#rust_humanize as */*
+Completed 200 OK in 78ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.6ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:55 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 290ms (Views: 77.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 68.2ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:55 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 305ms (Views: 119.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 78.5ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:56 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 267ms (Views: 80.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 44.1ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:56 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 299ms (Views: 97.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 73.4ms)
+
+
+Started GET "/search/ruby_json_serialize" for ::1 at 2025-10-10 15:27:56 -0700
+Processing by SearchController#ruby_json_serialize as */*
+Completed 200 OK in 280ms (Views: 79.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 56.5ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:57 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 425ms (Views: 75.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 24.9ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:57 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 406ms (Views: 75.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 9.7ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:58 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 445ms (Views: 118.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 47.9ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:58 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 415ms (Views: 75.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 9.6ms)
+
+
+Started GET "/search/rust_json_serialize" for ::1 at 2025-10-10 15:27:59 -0700
+Processing by SearchController#rust_json_serialize as */*
+Completed 200 OK in 408ms (Views: 75.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 12.0ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:33:46 -0700
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='RustAcceleratedDemo'*/[0m
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 296ms (Views: 110.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 69.0ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:33:51 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 330ms (Views: 115.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 47.1ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:34:22 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 325ms (Views: 112.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 99.5ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:34:22 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 367ms (Views: 113.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 89.9ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:34:22 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 313ms (Views: 110.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 91.8ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:34:23 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 373ms (Views: 120.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 91.2ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:34:23 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 312ms (Views: 110.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 90.5ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:34:24 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 314ms (Views: 111.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 90.6ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:34:24 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 300ms (Views: 112.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 78.1ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:34:24 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 304ms (Views: 112.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 79.9ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:34:25 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 305ms (Views: 114.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 80.7ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:34:25 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 312ms (Views: 109.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 91.7ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:34:25 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 302ms (Views: 113.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 78.6ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:34:26 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 304ms (Views: 112.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 80.6ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:34:26 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 351ms (Views: 115.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 80.7ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:34:27 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 359ms (Views: 116.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 84.2ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:34:27 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 355ms (Views: 116.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 83.1ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:34:27 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 354ms (Views: 114.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 83.1ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:34:28 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 354ms (Views: 115.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 82.0ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:34:28 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 356ms (Views: 114.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 83.8ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:34:29 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 356ms (Views: 117.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 82.0ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:34:29 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 363ms (Views: 112.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 92.0ms)
+
+
+Started GET "/search/rust_direct_json" for ::1 at 2025-10-10 15:38:21 -0700
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='RustAcceleratedDemo'*/[0m
+Processing by SearchController#rust_direct_json as */*
+  Rendering text template
+  Rendered text template (Duration: 0.0ms | GC: 0.0ms)
+Completed 200 OK in 147ms (Views: 1.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.1ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:38:56 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 292ms (Views: 108.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 68.6ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:38:56 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 346ms (Views: 115.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 62.3ms)
+
+
+Started GET "/search/rust_direct_json" for ::1 at 2025-10-10 15:38:57 -0700
+Processing by SearchController#rust_direct_json as */*
+  Rendering text template
+  Rendered text template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 136ms (Views: 3.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 4.5ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:38:57 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 312ms (Views: 111.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 88.7ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:38:57 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 366ms (Views: 113.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 90.0ms)
+
+
+Started GET "/search/rust_direct_json" for ::1 at 2025-10-10 15:38:58 -0700
+Processing by SearchController#rust_direct_json as */*
+  Rendering text template
+  Rendered text template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 132ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.4ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:38:58 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 305ms (Views: 111.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 83.4ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:38:58 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 322ms (Views: 113.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 95.6ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:38:58 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 301ms (Views: 111.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 76.7ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:38:59 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 312ms (Views: 110.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 88.5ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:38:59 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 306ms (Views: 118.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 76.7ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:39:00 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 301ms (Views: 112.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 77.3ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:39:00 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 302ms (Views: 112.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 77.5ms)
+
+
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:39:00 -0700
+Processing by SearchController#ruby_transform_json as */*
+Completed 200 OK in 314ms (Views: 111.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 90.0ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:39:01 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 348ms (Views: 114.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 76.1ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:39:01 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 349ms (Views: 114.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 77.4ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:39:02 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 350ms (Views: 113.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 77.3ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:39:02 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 361ms (Views: 112.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 90.8ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:39:02 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 351ms (Views: 114.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 77.9ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:39:03 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 351ms (Views: 114.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 78.0ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:39:03 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 353ms (Views: 114.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 77.9ms)
+
+
+Started GET "/search/rust_transform_json" for ::1 at 2025-10-10 15:39:04 -0700
+Processing by SearchController#rust_transform_json as */*
+Completed 200 OK in 352ms (Views: 113.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 80.3ms)
+
+
+Started GET "/search/rust_direct_json" for ::1 at 2025-10-10 15:39:04 -0700
+Processing by SearchController#rust_direct_json as */*
+  Rendering text template
+  Rendered text template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 130ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.4ms)
+
+
+Started GET "/search/rust_direct_json" for ::1 at 2025-10-10 15:39:04 -0700
+Processing by SearchController#rust_direct_json as */*
+  Rendering text template
+  Rendered text template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 127ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_direct_json" for ::1 at 2025-10-10 15:39:05 -0700
+Processing by SearchController#rust_direct_json as */*
+  Rendering text template
+  Rendered text template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 127ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_direct_json" for ::1 at 2025-10-10 15:39:05 -0700
+Processing by SearchController#rust_direct_json as */*
+  Rendering text template
+  Rendered text template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 128ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/search/rust_direct_json" for ::1 at 2025-10-10 15:39:05 -0700
+Processing by SearchController#rust_direct_json as */*
+  Rendering text template
+  Rendered text template (Duration: 0.3ms | GC: 0.3ms)
+Completed 200 OK in 128ms (Views: 0.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.4ms)
+
+
+Started GET "/search/rust_direct_json" for ::1 at 2025-10-10 15:39:05 -0700
+Processing by SearchController#rust_direct_json as */*
+  Rendering text template
+  Rendered text template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 129ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.2ms)
+
+
+Started GET "/search/rust_direct_json" for ::1 at 2025-10-10 15:39:05 -0700
+Processing by SearchController#rust_direct_json as */*
+  Rendering text template
+  Rendered text template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 145ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 17.4ms)
+
+
+Started GET "/search/rust_direct_json" for ::1 at 2025-10-10 15:39:06 -0700
+Processing by SearchController#rust_direct_json as */*
+  Rendering text template
+  Rendered text template (Duration: 0.1ms | GC: 0.1ms)
+Completed 200 OK in 128ms (Views: 0.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.1ms)
+
+
+Started GET "/search/rust_direct_json" for ::1 at 2025-10-10 15:39:55 -0700
+Processing by SearchController#rust_direct_json as HTML
+  Rendering text template
+  Rendered text template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 138ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:39:55 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/rust_direct_json" for ::1 at 2025-10-10 15:40:29 -0700
+Processing by SearchController#rust_direct_json as HTML
+  Rendering text template
+  Rendered text template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 140ms (Views: 0.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:40:30 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/search/ruby_transform_json" for ::1 at 2025-10-10 15:41:18 -0700
+Processing by SearchController#ruby_transform_json as HTML
+Completed 200 OK in 307ms (Views: 128.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 81.6ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for ::1 at 2025-10-10 15:41:19 -0700
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  

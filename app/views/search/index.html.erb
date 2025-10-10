@@ -1,0 +1,46 @@
+<h1>Rust Accelerated Gem Demo</h1>
+
+<div class="status">
+  <h2>Status:</h2>
+  <p><%= @status %></p>
+</div>
+
+<div class="hello-test">
+  <h2>Hello Method Test:</h2>
+  <p><%= @hello_result %></p>
+</div>
+
+<div class="search-test">
+  <h2>OpenSearch Client Test:</h2>
+  <p><%= @search_result %></p>
+</div>
+
+<div class="search-form">
+  <h2>Try a Custom Search:</h2>
+  <%= form_with url: search_index_path, method: :get, local: true do |form| %>
+    <%= form.text_field :q, placeholder: "Enter search query", value: params[:q] %>
+    <%= form.submit "Search" %>
+  <% end %>
+</div>
+
+<style>
+  body { font-family: Arial, sans-serif; margin: 40px; }
+  .status, .hello-test, .search-test, .search-form { 
+    margin: 20px 0; 
+    padding: 15px; 
+    border: 1px solid #ddd; 
+    border-radius: 5px; 
+  }
+  .search-form input[type="text"] { 
+    padding: 8px; 
+    margin-right: 10px; 
+    width: 200px; 
+  }
+  .search-form input[type="submit"] { 
+    padding: 8px 15px; 
+    background: #007cba; 
+    color: white; 
+    border: none; 
+    border-radius: 3px; 
+  }
+</style>

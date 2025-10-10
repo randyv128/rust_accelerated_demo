@@ -1,0 +1,47 @@
+# Multi-stage build for ARM64 Graviton deployment
+FROM --platform=linux/arm64 ruby:3.2-slim as builder
+
+# Install Rust and build dependencies
+RUN apt-get update && apt-get install -y \
+    build-essential \
+    curl \
+    pkg-config \
+    libssl-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install Rust
+RUN curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
+ENV PATH="/root/.cargo/bin:${PATH}"
+
+# Set working directory
+WORKDIR /app
+
+# Copy gem files
+COPY rust_accelerated_gem/ ./rust_accelerated_gem/
+COPY rust_accelerated_demo/Gemfile* ./
+
+# Install gems and compile Rust extension
+RUN cd rust_accelerated_gem && bundle install
+RUN cd rust_accelerated_gem && bundle exec rake compile
+
+# Production stage
+FROM --platform=linux/arm64 ruby:3.2-slim
+
+# Install runtime dependencies
+RUN apt-get update && apt-get install -y \
+    libssl3 \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+# Copy application
+COPY rust_accelerated_demo/ ./
+COPY --from=builder /app/rust_accelerated_gem/ ./rust_accelerated_gem/
+
+# Install production gems
+RUN bundle config set --local deployment 'true' && \
+    bundle config set --local without 'development test' && \
+    bundle install
+
+EXPOSE 3000
+CMD ["bundle", "exec", "rails", "server", "-b", "0.0.0.0"]
