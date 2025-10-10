@@ -86,18 +86,7 @@ For new developers joining the project:
 
 * **rust_accelerated_gem** (`./rust_accelerated_gem/`) - A Rust-accelerated gem for performance-critical operations
 
-## Available Rake Tasks
 
-```bash
-# Build all local path gems
-rake gems:build
-
-# Build and install local gems to system (for development)
-rake gems:build_and_install
-
-# Clean all local gem builds
-rake gems:clean
-```
 
 ## Running the Application
 
@@ -135,7 +124,8 @@ If local gems fail to build:
 
 3. Clean and rebuild:
    ```bash
-   rake gems:clean
+   # Clean the gem directory manually if needed
+   rm -rf rust_accelerated_gem/target rust_accelerated_gem/tmp
    ruby script/build-local-gems
    ```
 
